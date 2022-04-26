@@ -40,17 +40,17 @@ AI Moves tailors activities and trips based on each user’s interests. It can a
 
 ## Key Milestones (OKRs)
 
-** Year 1: **
+**Year 1:**
 - Create app and gain 1000 users
 
 - Develop 5 partnerships with influencers to promote growth
 
-** Year 2: **
+**Year 2:**
 - Improve recommendation algorithm (measured by average user ratings of trips)
 
 - Grow user base to 5,000 weekly active users
 
-** Year 3: **
+**Year 3:**
 - Grow user base to 10,000 weekly active users
 
 - Maintain 10,000 amount of daily/weekly users
