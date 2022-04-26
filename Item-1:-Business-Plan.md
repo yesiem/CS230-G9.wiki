@@ -21,3 +21,5 @@ Apple: $300 off your next purchase for items more than $1000
 Teaspoon: Team up with teaspoon for a free boba drink or a discount
 
 Round One: 10% off you first card purchase (card that holds the points used to play) 
+
+## **Meet the Team**
