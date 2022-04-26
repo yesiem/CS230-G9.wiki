@@ -4,3 +4,5 @@
 [Item 2: Cultural Policy](https://github.com/yesiem/CS230-G9/wiki/Item-2:-Cultural-Policy)
 
 [Item 3: Ethics Policy](https://github.com/yesiem/CS230-G9/wiki/Item-3:-Ethics-Policy)
+
+[Item 4: Experimental & Priorties ](https://github.com/yesiem/CS230-G9/wiki/Item-4:-Experimentation-&-Priorities)
