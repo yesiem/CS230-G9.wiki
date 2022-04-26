@@ -17,5 +17,7 @@ At AI Moves, ensuring the security, privacy, and safety of each user is our utmo
 As an AI-based company, we are here to provide an innovative driven atmosphere that enhances user’s leisures and entertainment. Today, many people rely on technology to make important decisions. As we advance to the future, we want to create an application that satisfies every user’s experience through every suggestive trip.   
 ## External Opportunities
 Apple: $300 off your next purchase for items more than $1000
+
 Teaspoon: Team up with teaspoon for a free boba drink or a discount
+
 Round One: 10% off you first card purchase (card that holds the points used to play) 
