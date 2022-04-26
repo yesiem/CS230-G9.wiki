@@ -29,7 +29,8 @@ Round One: 10% off you first card purchase (card that holds the points used to p
 ## Analysis of Competition 
 Closest Competitor: The Nudge
 
-## Description: An app and text based company that recommends things to do, trips, and activity schedules for the night/day. They hire contractors to research and make the recommendations. 
+## Description: 
+An app and text based company that recommends things to do, trips, and activity schedules for the night/day. They hire contractors to research and make the recommendations. 
 
 ## Short-comings: The Nudge app is not tailored to the user’s interests. It is also limited to 10 cities. 
 
