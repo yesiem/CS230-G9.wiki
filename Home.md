@@ -1,2 +1,2 @@
 # CS 230 Group 9
-[Item 1: Business Plan](https://github.com/yesiem/CS230-G9/wiki/Item-1:-Business-Plan)
+Item 1: Business Plan](https://github.com/yesiem/CS230-G9/wiki/Item-1:-Business-Plan)
