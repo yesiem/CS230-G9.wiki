@@ -26,6 +26,33 @@ Round One: 10% off you first card purchase (card that holds the points used to p
 
 ## **Strategy**:
 
+Analysis of Competition 
+Closest Competitor: The Nudge
+
+Description: An app and text based company that recommends things to do, trips, and activity schedules for the night/day. They hire contractors to research and make the recommendations. 
+
+Short-comings: The Nudge app is not tailored to the user’s interests. It is also limited to 10 cities. 
+
+Lesson: People desire personalization and customization in subscription services
+
+How is AI Moves different? 
+AI Moves tailors activities and trips based on each user’s interests. It can also be used in any city in the US.
+
+Key Milestones (OKRs)
+
+Year 1: 
+Create app and gain 1000 users
+Develop 5 partnerships with influencers to promote growth
+
+Year 2: 
+Improve recommendation algorithm (measured by average user ratings of trips)
+Grow user base to 5,000 weekly active users
+
+Year 3:
+Grow user base to 10,000 weekly active users
+ Maintain 10,000 amount of daily/weekly users
+
+
 ## **Slogan**:
 
 _Let’s open the world of AI to you_
