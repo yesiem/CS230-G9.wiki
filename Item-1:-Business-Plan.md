@@ -1,1 +1,3 @@
-Company Name: AI Moves
+# Company Name: AI Moves
+
+## Long Term Vision Statement
