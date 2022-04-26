@@ -1,6 +1,6 @@
 ## Core Items:
 ### Impact on social interaction
->> People can come together and talk about their achievements and discuss what their schedule that the AI recommended to them was and make conversation with what they did and if they liked it or not. People could make new friends because they are doing something they like and could meet others who also have the same interests as them.
+People can come together and talk about their achievements and discuss what their schedule that the AI recommended to them was and make conversation with what they did and if they liked it or not. People could make new friends because they are doing something they like and could meet others who also have the same interests as them.
 
 
 ### Information ethics
