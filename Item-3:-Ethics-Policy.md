@@ -5,7 +5,8 @@ Provide a space where people can come together and talk about achievements they'
 
 ### Information ethics
 AI Moves will make sure that whatever information we ask of our users, that it isn’t mishandled. We will protect their information as best we can using our team's encryption skills. We will also be sure to inform the user that we will not be selling their information.
-Be inclusive 
+
+### Be inclusive 
 AI Moves will try our best to be able to provide all services to our users and make sure to make them feel that they have a voice and will try our greatest to be able to accommodate their needs. We will also keep their suggestions in mind as we continue to evolve our company. 
 
 ### Transparency
