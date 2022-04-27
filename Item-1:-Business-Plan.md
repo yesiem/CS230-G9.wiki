@@ -24,6 +24,11 @@ Round One: 10% off you first card purchase (card that holds the points used to p
 
 ## **Meet the Team**:
 
+![image](https://user-images.githubusercontent.com/89561923/165435999-053a74fe-6294-4ee9-a619-dd0f761e14f3.png)
+
+
+
+
 ## **Strategy**:
 
 ### Analysis of Competition 
