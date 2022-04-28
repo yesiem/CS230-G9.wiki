@@ -70,5 +70,5 @@ AI Moves tailors activities and trips based on each user’s interests. It can a
 
 ## **Slogan**:
 
-_Let’s open the world of AI to you_
+_Let AI discover the world, so you can explore it_
 
